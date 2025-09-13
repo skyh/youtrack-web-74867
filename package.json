@@ -1,0 +1,7 @@
+{
+  "type": "module",
+  "dependencies": {
+    "dummy-lib": "*",
+    "dummy-lib-self-typed": "*"
+  }
+}
